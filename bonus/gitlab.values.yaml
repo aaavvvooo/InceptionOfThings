@@ -1,0 +1,25 @@
+global:
+  edition: ce
+  hosts:
+    domain: example.com
+    https: false
+  ingress:
+    configureCertmanager: false
+    tls:
+      enabled: false
+
+installCertmanager: false
+nginx-ingress:
+  enabled: false
+prometheus:
+  install: false
+gitlab-runner:
+  install: false
+registry:
+  enabled: false
+gitlab:
+  kas:
+    enabled: false
+
+certmanager-issuer:
+  email: admin@example.com
